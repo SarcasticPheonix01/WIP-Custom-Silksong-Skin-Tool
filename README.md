@@ -24,6 +24,7 @@ Includes the head pasted directly over the body (for simple changes) and a float
 
 
 
-# Current State of Project
-I would estimate that this project is around 60% done. I am aware this GitHub page is a bit rough, but it will be updated in the future to actually look pleasant on the eyes. I am not sure when this will be released, but hopefully sometime over the next week. Expect more details from me once we get closer to release! 
-Please send me a message with any questions, comments, or concerns! (pheonix0581 on discord)
+# Current State of Project (Updated 12/09)
+This project is taking a lot longer than expected. I've never developed a tool that has as many moving parts as this one, and fixing one part means I have to rework a different part of it. The GUI will not be available for some time, and the next prototype will likely be run from the command prompt. Even with all the work I have done the project estimate is still low, about 50% as of now. A prototype release will hopefully be coming before the end of the year, 
+
+Expect more details once we get closer to release. Feel free to send me a message with any questions or advice! (pheonix0581 on discord)
