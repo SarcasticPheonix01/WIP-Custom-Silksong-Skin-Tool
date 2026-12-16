@@ -24,7 +24,12 @@ Includes the head pasted directly over the body (for simple changes) and a float
 
 
 
-# Current State of Project (Updated 12/09)
+# Current State of Project 
+Update 12/15
+Made a mistake regarding the implementation of the tool for users. This will set things back even further, as I figure out how to implement it in a useable way. I'm not even sure what the percentage completion is at anymore lol. The release window will release on how much free time I have, and how much motivation I have left to give.
+
+Update 12/09
 This project is taking a lot longer than expected. I've never developed a tool that has as many moving parts as this one, and fixing one part means I have to rework a different part of it. The GUI will not be available for some time, and the next prototype will likely be run from the command prompt. Even with all the work I have done the project estimate is still low, about 50% as of now. A prototype release will hopefully be coming before the end of the year, 
 
-Expect more details once we get closer to release. Feel free to send me a message with any questions or advice! (pheonix0581 on discord)
+
+Expect more details once we get closer to release. Feel free to send me a DM at pheonix0581 on discord :)
