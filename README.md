@@ -3,9 +3,6 @@ A tool specifically made for artists working on Hollow Knight: Silksong custom s
 
 Names suggestions would be highly appreciated!
 
-## Notice 12/21
-This project will be put on hold for a bit. I need time for me or other people to extract and organize Hornet's Sea of Sorrow sprites. For the next few weeks I also need an easier, less stressful, project, as the holidays are coming up and I will be recovering from dental surgery over the new year. Not sure how many people actually care or will be seeing this, but I might as well give an update.
-
 ## About
 I have been interested in making tools for skin creation for a long time, even though I cannot draw to save my life. After researching I found that there were no tools yet created that automated part of the process, aside from Custom Knight, Custom Knight Creator, and tools that change Hornet's cloak color. While looking through the sprite sheets and animations (thanks Custom Knight!) I found that many head shapes are copied from sprite to sprite.
 
